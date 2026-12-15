@@ -1,0 +1,8 @@
+{
+  "name": "rooftop-rumble-online",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "start": "node server.mjs" },
+  "dependencies": { "faye-websocket": "^0.11.4" }
+}
